@@ -1,0 +1,7 @@
+PySide6
+pyqtgraph
+numpy
+psutil
+PyOpenGL
+PyOpenGL_accelerate
+scikit-learn
